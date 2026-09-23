@@ -284,3 +284,14 @@ We thank the authors for their excellent works:
     networks[J]. Advances in Neural Information Processing Systems, 2026, 38: 23742-23767.
     [FocalCodec Code](https://github.com/lucadellalib/focalcodec)
 
+## 📚 Citation
+```bibtex
+@inproceedings{li26e_interspeech,
+  title     = {{Noisy Environment Adaptation of Neural Speech Codec via Focal Mask and Noise Feature Separation}},
+  author    = {Shaokai Li and Weiping Tu and Yuhong Yang},
+  year      = {2026},
+  booktitle = {{Interspeech 2026}},
+  pages     = {1069--1073},
+  doi       = {10.21437/Interspeech.2026-512},
+  issn      = {2958-1796},
+}
